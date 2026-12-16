@@ -1,0 +1,42 @@
+streamlit>=1.32.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+pandas>=2.1.0
+requests>=2.31.0
+pillow>=10.0.0
+huggingface_hub>=0.23.0
+transformers
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# OCR for screenshot / image input in the AI Mentor chat.
+rapidocr>=3.9.0
+pytesseract>=0.3.13
+# DEPENDENCY NOTES
+# Core:
+# - streamlit
+# - numpy
+# - matplotlib
+# - pandas
+# - requests
+# - pillow
+# - huggingface_hub
+# - fastapi
+# - uvicorn
+# - pydantic
+# - python-dotenv
+
+# OCR:
+# - rapidocr
+# - pytesseract (optional)
+
+# NOTE:
+# rapidocr-onnxruntime has been replaced by rapidocr because
+# rapidocr-onnxruntime does not support Python 3.13.
+# Optional local Hugging Face / Transformers mode:
+# Install transformers and a compatible PyTorch version separately
+# only if AI_MODE=local is used.
+# Ollama is an external application/service and is not installed
+# through pip.

@@ -1,0 +1,148 @@
+[
+  {
+    "name": "Priyanshi Tandel",
+    "email": "priyanshi@gmail.com",
+    "password": "1234",
+    "language": "Python",
+    "joined": "2026-05-01",
+    "last_active": "2026-08-05",
+    "xp": 120,
+    "streak": 8,
+    "quizzes": 12,
+    "problems": 48,
+    "accuracy_history": [
+      {
+        "date": "2026-05-01",
+        "acc": 70
+      },
+      {
+        "date": "2026-05-06",
+        "acc": 75
+      },
+      {
+        "date": "2026-05-11",
+        "acc": 80
+      },
+      {
+        "date": "2026-05-16",
+        "acc": 78
+      },
+      {
+        "date": "2026-05-21",
+        "acc": 85
+      },
+      {
+        "date": "2026-05-26",
+        "acc": 88
+      }
+    ],
+    "skills": {
+      "Python": 85,
+      "C": 60
+    },
+    "certs": {
+      "Python": {
+        "score": 90,
+        "date": "2026-06-10",
+        "id": "AIOT-PY-DEMO01"
+      }
+    }
+  },
+  {
+    "name": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "password": "1234",
+    "language": "Java",
+    "joined": "2026-05-01",
+    "last_active": "2026-08-05",
+    "xp": 90,
+    "streak": 5,
+    "quizzes": 9,
+    "problems": 31,
+    "accuracy_history": [
+      {
+        "date": "2026-05-01",
+        "acc": 60
+      },
+      {
+        "date": "2026-05-06",
+        "acc": 65
+      },
+      {
+        "date": "2026-05-11",
+        "acc": 70
+      },
+      {
+        "date": "2026-05-16",
+        "acc": 72
+      },
+      {
+        "date": "2026-05-21",
+        "acc": 75
+      }
+    ],
+    "skills": {
+      "Java": 75,
+      "Python": 55
+    },
+    "certs": {}
+  },
+  {
+    "name": "Sneha Patel",
+    "email": "sneha@gmail.com",
+    "password": "1234",
+    "language": "C++",
+    "joined": "2026-05-01",
+    "last_active": "2026-08-05",
+    "xp": 150,
+    "streak": 12,
+    "quizzes": 15,
+    "problems": 60,
+    "accuracy_history": [
+      {
+        "date": "2026-05-01",
+        "acc": 75
+      },
+      {
+        "date": "2026-05-06",
+        "acc": 80
+      },
+      {
+        "date": "2026-05-11",
+        "acc": 82
+      },
+      {
+        "date": "2026-05-16",
+        "acc": 88
+      },
+      {
+        "date": "2026-05-21",
+        "acc": 90
+      },
+      {
+        "date": "2026-05-26",
+        "acc": 92
+      }
+    ],
+    "skills": {
+      "C++": 90,
+      "Python": 70
+    },
+    "certs": {}
+  },
+  {
+    "name": "Mantasha Shaikh",
+    "email": "mantasha18k@gmail.com",
+    "password": "123456",
+    "language": "Python",
+    "joined": "2026-05-01",
+    "last_active": "2026-08-05",
+    "xp": 0,
+    "streak": 1,
+    "quizzes": 0,
+    "problems": 0,
+    "accuracy_history": [],
+    "skills": {},
+    "certs": {}
+  }
+]

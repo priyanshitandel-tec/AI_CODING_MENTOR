@@ -1,0 +1,11 @@
+cd Project_504_AIOT
+python -m uvicorn main:app --reload
+
+cd Project_504_AIOT
+python -m streamlit run app.py
+
+OLLAMA
+
+ollama list
+ollama pull qwen2.5-coder:7b
+ollama pull qwen2.5-coder:3b
